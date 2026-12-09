@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constrular | Assistente Virtual</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>🏗️ CONSTRULAR</h1>
+    <p>Materiais de Construção</p>
+</header>
+
+<main class="chat-container">
+
+    <h2>Assistente Virtual</h2>
+
+    <div id="chat">
+        <div class="mensagem bot">
+            Olá! Seja bem-vindo à Constrular!
+            Sou seu assistente virtual.
+            Como posso ajudar?
+        </div>
+    </div>
+
+    <div class="entrada">
+        <input
+            type="text"
+            id="mensagem"
+            placeholder="Digite sua mensagem..."
+        >
+
+        <button onclick="enviarMensagem()">
+            Enviar
+        </button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Constrular - Sistema Inteligente</p>
+    <a href="gestor.html">Acesso ao gestor</a>
+</footer>
+
+</body>
+</html>
